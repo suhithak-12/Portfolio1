@@ -1,0 +1,731 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhithareddy Kantareddy | Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #f7f8fa;
+            color: #182638;
+            font: 16px/1.65 system-ui, sans-serif;
+        }
+
+        main, nav {
+            max-width: 1050px;
+            margin: auto;
+            padding: 0 24px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            align-items: center;
+            flex-wrap: wrap;
+            padding-top: 22px;
+            padding-bottom: 22px;
+        }
+
+        nav strong {
+            margin-right: auto;
+        }
+
+        a {
+            color: #146b72;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background: #e8f1f0;
+            border-block: 1px solid #d8e5e3;
+            padding: 65px 0;
+        }
+
+        h1 {
+            font-size: clamp(36px, 6vw, 62px);
+            line-height: 1.1;
+            letter-spacing: -0.045em;
+            margin: 12px 0;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin: 0 0 18px;
+        }
+
+        h3 {
+            line-height: 1.3;
+            margin: 5px 0 10px;
+        }
+
+        p {
+            margin: 8px 0 15px;
+        }
+
+        .eyebrow, small {
+            color: #526b72;
+            font-size: 13px;
+            font-weight: 650;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .intro {
+            max-width: 780px;
+            font-size: 18px;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .links a {
+            border: 1px solid #a8c4c3;
+            padding: 9px 16px;
+            border-radius: 7px;
+            background: white;
+        }
+
+        .links a:first-child {
+            background: #17666c;
+            color: white;
+        }
+
+        section {
+            padding: 42px 0;
+            border-bottom: 1px solid #dce2e7;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #dce2e7;
+            border-radius: 12px;
+            padding: 23px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .tags span {
+            background: #edf3f3;
+            color: #24565b;
+            padding: 4px 9px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        ul {
+            padding-left: 19px;
+            margin: 8px 0;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        .skills h3 {
+            font-size: 16px;
+        }
+
+        .skills p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .education {
+            display: grid;
+            gap: 14px;
+        }
+
+        footer {
+            padding: 28px 0;
+            color: #526b72;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                gap: 12px;
+            }
+
+            header {
+                padding: 38px 0;
+            }
+
+            section {
+                padding: 30px 0;
+            }
+        }
+    .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.profile-picture {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .profile-picture {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero .links {
+        justify-content: center;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <strong>SK / Portfolio</strong>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ABOUT ME -->
+
+<header id="about">
+    <main class="hero">
+
+        <div class="hero-text">
+
+            <div class="eyebrow">
+                Computer Science · New Mexico Tech
+            </div>
+
+            <h1>Suhithareddy Kantareddy</h1>
+
+            <h3>
+                Software Engineering · AI & Machine Learning · Cybersecurity
+            </h3>
+
+            <p class="intro">
+                I am a Computer Science graduate student interested
+                in building reliable, scalable, and secure AI-powered
+                software systems. My experience spans backend development,
+                machine learning pipelines, large-scale data processing,
+                collaborative software development, system design,
+                debugging, and performance evaluation.
+
+                I enjoy translating emerging research into practical
+                applications.
+            </p>
+
+            <div class="links">
+
+                <a href="mailto:suhithareddy.kantareddy@gmail.com">
+                    Contact Me
+                </a>
+
+                <a href="https://github.com/suhithak-12"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/suhitha-kantareddy-1b69722b2/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <img src="Image.JPEG"
+             alt="Suhithareddy Kantareddy"
+             class="profile-picture">
+
+    </main>
+</header>
+
+
+    <main>
+
+        <!-- SOFTWARE PROJECTS -->
+
+        <section id="projects">
+            <h2>Software Engineering Projects</h2>
+
+            <div class="grid">
+
+                <article class="card">
+                    <small>April 2026</small>
+                    <h3>DrDan Defense</h3>
+
+                    <p>
+                        ML-powered desktop cybersecurity suite for
+                        network intrusion detection, malware scanning,
+                        and real-time monitoring.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Implemented Random Forest classification,
+                            anomaly detection, SHA-256 malware signatures,
+                            YARA rules, and file entropy analysis.
+                        </li>
+
+                        <li>
+                            Integrated live packet capture, threat
+                            visualization, security notifications,
+                            and a centralized dashboard.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Machine Learning</span>
+                        <span>Random Forest</span>
+                        <span>YARA</span>
+                        <span>Cybersecurity</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <small>December 2025</small>
+                    <h3>Alice in CryptoLand</h3>
+
+                    <p>
+                        Attribute-based encrypted messenger with
+                        secure role-based message protection.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Developed AES-GCM encryption and
+                            SHA-256-derived keys for attribute-based
+                            access control.
+                        </li>
+
+                        <li>
+                            Built REST APIs for chat rooms, user
+                            approval, attribute management,
+                            and messaging.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>JavaScript</span>
+                        <span>AES-GCM</span>
+                        <span>REST APIs</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <small>March 2025</small>
+                    <h3>Self-Care App</h3>
+
+                    <p>
+                        Mental health mobile application featuring
+                        emotion tracking, motivational content,
+                        user login, and virtual pet interactions.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Collaborated through GitHub on version
+                            control, debugging, and feature integration.
+                        </li>
+
+                        <li>
+                            Conducted risk analysis, mitigation
+                            planning, and project scheduling.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Kivy</span>
+                        <span>AWS RDS</span>
+                        <span>MySQL</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- RESEARCH EXPERIENCE -->
+
+        <section id="research">
+            <h2>Research Experience</h2>
+
+            <div class="grid">
+
+                <article class="card">
+                    <small>May 2026 – Present | New Mexico Tech</small>
+
+                    <h3>Drought Prediction / Machine Learning</h3>
+
+                    <ul>
+                        <li>
+                            Developed XGBoost classification models
+                            for eight drought severity transitions
+                            using historical drought and ERA5-Land
+                            climate data.
+                        </li>
+
+                        <li>
+                            Integrated large-scale geospatial and
+                            time-series datasets covering over
+                            81,000 grid cells across the continental
+                            United States.
+                        </li>
+
+                        <li>
+                            Applied SHAP and GeoSHAP to interpret
+                            predictions and identify influential
+                            environmental drivers.
+                        </li>
+
+                        <li>
+                            Evaluated meteorological and socioeconomic
+                            variables using time-based validation
+                            and comparative modeling.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>XGBoost</span>
+                        <span>SHAP</span>
+                        <span>GeoSHAP</span>
+                        <span>Explainable AI</span>
+                        <span>Geospatial Analysis</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>
+                        Large Language Models for Lithium
+                        Bioleaching Literature Analysis
+                    </h3>
+
+                    <ul>
+                        <li>
+                            Contributed to an LLM-based literature
+                            analysis pipeline for identifying
+                            microorganisms associated with lithium
+                            bioleaching.
+                        </li>
+
+                        <li>
+                            Used pretrained language models to
+                            rank scientific publications by relevance.
+                        </li>
+
+                        <li>
+                            Applied instruction-tuned language
+                            models to extract microbial names.
+                        </li>
+
+                        <li>
+                            Incorporated LPSN taxonomic validation
+                            and supported a curated microbial dataset
+                            for comparison with environmental
+                            metagenomic data from Superfund sites.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>LLMs</span>
+                        <span>Data Validation</span>
+                        <span>Literature Analysis</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <small>
+                        January – May 2025 | New Mexico Tech
+                    </small>
+
+                    <h3>Deep Learning Optimization in WSNs</h3>
+
+                    <p>Research with Dr. Hamdy Soliman.</p>
+
+                    <ul>
+                        <li>
+                            Analyzed energy-efficient and secure
+                            underwater wireless sensor networks.
+                        </li>
+
+                        <li>
+                            Explored reinforcement learning, deep
+                            learning, and federated learning for
+                            routing, anomaly detection, and
+                            data aggregation.
+                        </li>
+
+                        <li>
+                            Conducted MATLAB and OMNET++ simulations
+                            to evaluate network performance and
+                            optimization strategies.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>MATLAB</span>
+                        <span>OMNET++</span>
+                        <span>Deep Learning</span>
+                        <span>Federated Learning</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section id="skills">
+            <h2>Technical & Professional Skills</h2>
+
+            <div class="grid skills">
+
+                <article class="card">
+                    <h3>Programming Languages</h3>
+                    <p>
+                        Python, Java, C, JavaScript,
+                        HTML/CSS, SQL, LaTeX
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Frameworks & Libraries</h3>
+                    <p>
+                        Flask, Kivy, scikit-learn,
+                        Pandas, NumPy, Java Swing
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Cybersecurity & Networking</h3>
+                    <p>
+                        TCP/IP, Socket Programming, AES-GCM,
+                        SHA-256, YARA, Network Intrusion Detection,
+                        Malware Analysis, Packet Analysis
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Machine Learning & Data</h3>
+                    <p>
+                        Machine Learning, Random Forest,
+                        Anomaly Detection, Data Analysis,
+                        Data Validation, Model Training & Evaluation
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Databases</h3>
+                    <p>MySQL, AWS RDS</p>
+                </article>
+
+                <article class="card">
+                    <h3>Developer Tools</h3>
+                    <p>
+                        Git, GitHub, Linux/Unix, Bash,
+                        Flex, Bison, GCC, Make
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Core Computer Science Concepts</h3>
+                    <p>
+                        REST APIs, Object-Oriented Programming,
+                        Data Structures, Compiler Design,
+                        Semantic Analysis, Access Control,
+                        Distributed Systems
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Professional Skills</h3>
+                    <p>
+                        Communication, Leadership, Team Collaboration,
+                        Time Management, Problem Solving, Creativity
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <div class="education">
+
+                <article class="card">
+                    <small>Expected May 2027</small>
+
+                    <h3>Master of Science in Computer Science</h3>
+
+                    <p>
+                        New Mexico Institute of Mining and Technology
+                        · Socorro, NM
+                    </p>
+
+                    <p>
+                        <strong>Focus:</strong>
+                        Machine Learning, Artificial Intelligence,
+                        and Data-Driven Modeling.
+                    </p>
+
+                    <p>
+                        Developing and evaluating machine learning
+                        models for real-world applications and
+                        large-scale datasets. Conducting research
+                        in predictive modeling, deep learning,
+                        geospatial analysis, and optimization.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <small>May 2026</small>
+
+                    <h3>Bachelor of Science in Computer Science</h3>
+
+                    <p>
+                        New Mexico Institute of Mining and Technology
+                        · Socorro, NM
+                    </p>
+
+                    <p>
+                        <strong>Relevant Coursework:</strong>
+                        Machine Learning, Data Structures, Algorithms,
+                        Sensor Networks, System Programming,
+                        Computer System Organization,
+                        Object-Oriented Programming,
+                        Software Engineering, and Discrete Mathematics.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+
+        <section id="certifications">
+            <h2>Certifications</h2>
+
+            <article class="card">
+                <h3>Introduction to Data Science</h3>
+                <p>Cisco</p>
+
+                <a href="https://www.credly.com/badges/9a782ceb-564d-4eb6-9491-9a53768abf73/public_url"
+                   target="_blank" rel="noopener noreferrer">
+                    View Credential on Credly ↗
+                </a>
+            </article>
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact">
+            <h2>Get in Touch</h2>
+
+            <p>
+                I am interested in software engineering, artificial
+                intelligence, machine learning, and research
+                opportunities. Feel free to reach out to discuss
+                potential opportunities or collaborations.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:suhithareddy.kantareddy@gmail.com">
+                    suhithareddy.kantareddy@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <a href="https://github.com/suhithak-12"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                |
+
+                <a href="https://www.linkedin.com/in/suhitha-kantareddy-1b69722b2/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer>
+            &copy; 2026 Suhithareddy Kantareddy.
+            All rights reserved.
+        </footer>
+
+    </main>
+
+</body>
+</html>
